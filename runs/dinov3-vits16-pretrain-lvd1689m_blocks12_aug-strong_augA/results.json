@@ -1,0 +1,53 @@
+{
+ "cfg": {
+  "BACKBONE": "facebook/dinov3-vits16-pretrain-lvd1689m",
+  "TRAIN_BLOCKS": 12,
+  "HIDDEN_DIM": 1024,
+  "AUG": "strong",
+  "EPOCHS": null,
+  "BATCH_SIZE": 128,
+  "LR_HEAD": 0.001,
+  "LR_BACKBONE": 2e-05,
+  "WEIGHT_DECAY": 0.05,
+  "WARMUP_STEPS": 100,
+  "TEMP_INIT": 0.07,
+  "SEED": 0,
+  "RUN_TAG": "augA",
+  "QUICK_RUN": false,
+  "SAVE_TO_DRIVE": true,
+  "DRIVE_DIR": "/content/drive/MyDrive/sketch_lab",
+  "LOCAL_ZIP": "",
+  "STUDENT_ZIP_ID": "1VzzfJdszuVJTyxpefE93C9sP8soIe-q1",
+  "DATA_DIR": "/content/data",
+  "CACHE_DIR": "/content/cache",
+  "RUNS_DIR": "",
+  "NUM_WORKERS": 2,
+  "QUICK_CLASSES": 20
+ },
+ "hardware": "Tesla T4",
+ "train_minutes": 25.5343976020813,
+ "epochs": 20,
+ "test": {
+  "s2p_cat": {
+   "1": 88.42077255249023,
+   "5": 96.21091485023499,
+   "10": 97.9199767112732
+  },
+  "s2p_inst": {
+   "1": 39.90460932254791,
+   "5": 79.23953533172607,
+   "10": 90.54054021835327
+  },
+  "p2s_cat": {
+   "1": 92.96000003814697,
+   "5": 97.9200005531311,
+   "10": 98.4000027179718
+  },
+  "p2s_inst": {
+   "1": 54.79999780654907,
+   "5": 86.87999844551086,
+   "10": 94.72000002861023
+  }
+ },
+ "class_acc": 86.49973273277283
+}
